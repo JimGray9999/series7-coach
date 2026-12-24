@@ -37,7 +37,7 @@ The checks cover the format of generated questions, not their accuracy. Verify A
 ## Quick start
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/JimGray9999/series7-coach.git
 cd series7-coach
 npm install
 npm start
