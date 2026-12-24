@@ -31,7 +31,7 @@ export default function App() {
       <header style={styles.header}>
         <div style={styles.headerInner}>
           <div style={styles.brandRow}>
-            <div style={styles.finraBadge}>FINRA</div>
+            <div style={styles.badge}>S7</div>
             <div>
               <h1 style={styles.title}>Series 7 Coach</h1>
               <p style={styles.subtitle}>General Securities Representative Exam · Professional Prep</p>
@@ -94,7 +94,7 @@ const styles = {
   },
   headerInner: { maxWidth: 960, margin: "0 auto" },
   brandRow: { display: "flex", alignItems: "flex-start", gap: 16, marginBottom: 16 },
-  finraBadge: {
+  badge: {
     background: "#1a6b4a", color: "#fff", fontFamily: "monospace",
     fontSize: 11, fontWeight: 700, letterSpacing: 2,
     padding: "4px 10px", borderRadius: 2, marginTop: 4, whiteSpace: "nowrap",
